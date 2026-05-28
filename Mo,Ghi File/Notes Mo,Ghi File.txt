@@ -1,0 +1,17 @@
+| Mode  | Chức năng chính | Hành vi cụ thể                                         |
+| ----- | --------------- | ------------------------------------------------------ |
+| `"r"` | Đọc file        | Chỉ đọc, file phải tồn tại, không ghi được             |
+| `"w"` | Ghi file        | Ghi đè toàn bộ file (xóa nội dung cũ), tạo nếu chưa có |
+| `"a"` | Ghi file        | Ghi nối vào cuối file, không xóa nội dung cũ           |
+| `"x"` | Ghi file        | Tạo file mới để ghi, nếu file đã tồn tại → lỗi         |
+
+
+with open(file_name, "w", encoding="utf-8") as file:
+tương tự file = open("data.txt", "r") đều được đặt tên là "file" 
+nhưng with open tự động file.close() còn file.open(" ") thì phải file.close() thủ công
+
+file.write(" ") viết nội dung vào file
+noi_dung = file.read() lưu nội dung của file vào biến noi_dung
+
+print(dong.strip()) xóa \n trước và sau của biến dong
+end = "" xóa \n của print
