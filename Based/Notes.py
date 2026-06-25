@@ -1,12 +1,14 @@
-| Cách import               | Cách gọi        |
-| ------------------------- | --------------- |
-| `import array`            | `array.array()` |
-| `from array import *`     | `array()`       |
-| `from array import array` | `array()`       |                                                
+"""                                                Notes Python                                       """
 
+| Cách import               | Cách gọi      |
+| ------------------------- | --------------|
+| import array              | array.array() |
+| from array import *       | array()       |
+| from array import array   | array()       |                                                
+    
 ==================================================================================================================================================================
                                                      # Các kiểu dữ liệu cơ bản
-name = "Gemini"          # String (Chuỗi)
+name = "Vinh"          # String (Chuỗi)
 age = 25                 # Integer (Số nguyên)
 height = 1.75            # Float (Số thực)
 is_active = True         # Boolean (Đúng/Sai)
@@ -28,81 +30,6 @@ thislist = ["apple", "banana", "cherry"]
 for index, value in enumerate(thislist):
     print(f"Vị trí {index} là {value}")
 ==================================================================================================================================================================
-                                                    # List
-# 1. append(): Thêm phần tử vào cuối
-my_list = [1, 2, 3]
-my_list.append(4)
-print(my_list)         # [1, 2, 3, 4]
-
-
-# 2. insert(i, x): Chèn phần tử x vào vị trí i
-my_list = [1, 2, 3]
-my_list.insert(1, 99)
-print(my_list)     # [1, 99, 2, 3]
-
-
-# 3. pop(i): Xóa và trả về phần tử tại vị trí i
-my_list = [10, 20, 30, 40]
-x = my_list.pop(2)
-print(x)  # 30
-
-# 4. remove(x): Xóa phần tử đầu tiên có giá trị x
-my_list = [10, 20, 30, 20]
-my_list.remove(20)
-print(my_list)     # [10, 30, 20]
-
-
-# 5. index(x): Tìm vị trí đầu tiên của phần tử có giá trị x
-my_list = [5, 8, 2, 8]
-pos = my_list.index(8)
-print(pos)     # 1
-
-# 6. sort(): Sắp xếp từ nhỏ tới lớn
-my_list = [2, 4, 1, 3]
-my_list.sort()
-print(my_list)
-
-# 7. reverse(): Đảo ngược thứ tự các phần tử
-my_list = [1, 2, 3, 4]
-my_list.reverse()
-print(my_list)     # [4, 3, 2, 1]
-
-
-# 8. tolist(): Chuyển array thành list
-from array import *
-
-arr = array('i', [1, 2, 3])
-my_list = arr.tolist()
-print(my_list)     # [1, 2, 3]
-==================================================================================================================================================================
-                                                   # Array
-1. Khởi tạo mảng
-import array as arr                    # Import thư viện array với tên viết tắt arr
-my_array = arr.array('i', [10, 20])    # Tạo mảng số nguyên ('i') với dữ liệu ban đầu
-float_array = arr.array('d', [1.5])    # Tạo mảng số thực ('d') với dữ liệu ban đầu
-
-2. Thêm phần tử
-my_array.append(50)                    # Thêm số 50 vào cuối mảng
-my_array.insert(1, 15)                 # Chèn số 15 vào vị trí index 1
-my_array.extend([60, 70])              # Thêm nhiều phần tử hoặc nguyên một list hoặc array khác vào cuối mảng cùng lúc
-
-3. Xóa phần tử
-my_array.remove(15)                    # Xóa phần tử có giá trị 15 đầu tiên tìm thấy
-my_array.pop()                         # Xóa và trả về phần tử ở vị trí cuối cùng
-my_array.pop(1)                        # Xóa và trả về phần tử ở vị trí index 1
-
-4. Truy xuất và Cập nhật
-print(my_array[0])                     # Lấy giá trị phần tử ở vị trí index 0
-my_array[0] = 99                       # Thay đổi giá trị phần tử ở vị trí index 0 thành 99
-sub_array = my_array[1:4]              # Cắt và tạo mảng mới từ index 1 đến index 3
-
-5. Các thao tác tiện ích khác
-my_array.index(40)                     # Tìm vị trí index của phần tử có giá trị 40
-my_array.count(50)                     # Đếm số lần giá trị 50 xuất hiện trong mảng
-my_array.reverse()                     # Đảo ngược thứ tự các phần tử trong mảng
-my_array.tolist()                      # Chuyển đổi array thành list thông thường của Python
-
-==================================================================================================================================================================
                                                 # Lặt Vặt 
 # Nhập số nguyên
 so_nguyen = int(input("Nhập một số nguyên: "))
@@ -113,10 +40,10 @@ b = int(input("Nhập số b: "))
 c = a + b
 print(f"\nTổng của {a} và {b} là: {c}")        # Xuất có biến
 
-''' Các tham số bổ trợ:
+Các tham số bổ trợ:
 sep: Quy định ký tự ngăn cách giữa các giá trị (mặc định là khoảng trắng): print("01", "12", "2024", sep="-")  # 01-12-2024
 end: Quy định ký tự kết thúc dòng (mặc định là ký tự xuống dòng): print("Hello", "World", end=" ")             # Hello World 
-Định dạng chuỗi (f-string): Giúp chèn trực tiếp biến vào chuỗi: print(f"Kết quả là: {bien}") '''
+Định dạng chuỗi (f-string): Giúp chèn trực tiếp biến vào chuỗi: print(f"Kết quả là: {bien}") 
 
 # Độ dài chuỗi
 a = "Hello, World"
@@ -156,8 +83,8 @@ print(f"Vị trí: {index}")       # 22
 pos = text.index("bạn")         # Sử dụng index()  
 print(f"Vị trí: {pos}")         # 11 
 
-''' Sự Khác Nhau
-==> KHI KHÔNG TÌM THẤY: find() → trả về -1 || index() → báo lỗi '''
+ Sự Khác Nhau
+==> KHI KHÔNG TÌM THẤY: find() → trả về -1 || index() → báo lỗi 
 
 # Tìm Kiếm Nâng Cao
 Toán tử in: Kiểm tra sự tồn tại nhanh chóng (trả về True/False)
@@ -165,9 +92,6 @@ Toán tử in: Kiểm tra sự tồn tại nhanh chóng (trả về True/False)
 if "Python" in "Hello Python":
     print("Tìm thấy!")
 else: print("Không tìm thấy")
-
-
-# String
 
 # In Hoa/ In Thường
 txt = "Hello"
@@ -310,3 +234,5 @@ my_dict.keys()                         # Lấy danh sách tất cả các Khóa 
 my_dict.values()                       # Lấy danh sách tất cả các Giá trị (Values) đang có trong Dict
 my_dict.items()                        # Lấy danh sách các cặp (Key, Value), thường dùng cho vòng lặp for
 print("name" in my_dict)               # Kiểm tra xem Khóa "name" có tồn tại trong Dict hay không (Trả về True/False)
+
+==================================================================================================================================================================
