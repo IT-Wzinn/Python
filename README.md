@@ -6,7 +6,6 @@
   *From fundamentals to data structures — a structured self-study journey in Python.*
 
   <br/>
-
   ![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=flat-square&logo=python&logoColor=white)
   ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
   ![Status](https://img.shields.io/badge/Status-In%20Progress-orange?style=flat-square)
@@ -24,7 +23,6 @@
 - [Object-Oriented Programming — OOP](#-object-oriented-programming--oop)
 - [Data Structures & Algorithms — DSA](#️-data-structures--algorithms--dsa)
 - [How to Use](#-how-to-use)
-- [License](#-license)
 
 ---
 
@@ -80,9 +78,7 @@ Python/
 
 > Covers the essential building blocks of Python: types, I/O, control flow, collections, and modules.
 
-<div align="center">
-  <img src=".vscode/1.webp" alt="Python Basics" width="660px" />
-</div>
+
 
 | # | Topic | Details |
 |---|-------|---------|
@@ -106,9 +102,7 @@ print(f"Hello {name}! Your average score is {avg:.1f}")
 # Output: Hello Vinh! Your average score is 8.5
 ```
 
-<div align="center">
-  <img src=".vscode/2.webp" alt="Python Collections" width="660px" />
-</div>
+
 
 ---
 
@@ -116,9 +110,7 @@ print(f"Hello {name}! Your average score is {avg:.1f}")
 
 > The four pillars of OOP implemented in Python with practical, real-world examples.
 
-<div align="center">
-  <img src=".vscode/3.webp" alt="OOP in Python" width="660px" />
-</div>
+
 
 | # | File | Concept | Description |
 |---|------|---------|-------------|
@@ -145,9 +137,7 @@ for animal in [Dog(), Cat()]:
     print(animal.speak())
 ```
 
-<div align="center">
-  <img src=".vscode/4.webp" alt="OOP Concepts" width="660px" />
-</div>
+
 
 ---
 
@@ -155,9 +145,7 @@ for animal in [Dog(), Cat()]:
 
 > Core data structures implemented from first principles using Python's built-in tools.
 
-<div align="center">
-  <img src=".vscode/5.webp" alt="Data Structures" width="660px" />
-</div>
+
 
 | # | File | Structure | Key Operations |
 |---|------|-----------|---------------|
@@ -179,13 +167,7 @@ queue.append("a"); queue.append("b"); queue.append("c")
 print("Queue dequeue:", queue.popleft())  # a — FIFO
 ```
 
-<div align="center">
-  <img src=".vscode/6.webp" alt="Algorithms" width="660px" />
-</div>
 
-<div align="center">
-  <img src=".vscode/7.webp" alt="DSA Overview" width="660px" />
-</div>
 
 ---
 
