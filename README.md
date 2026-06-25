@@ -32,8 +32,6 @@
 
 This repository documents my personal learning path in Python — from core syntax and OOP principles to fundamental data structures and algorithms. Each folder is organized by topic, with clean, commented code files that serve as both practice exercises and reference notes.
 
-> **Mục tiêu:** Xây dựng nền tảng Python vững chắc, từ cú pháp cơ bản đến tư duy giải thuật — phục vụ định hướng AI Engineering.
-
 ---
 
 ## 🎥 Video Tutorial
@@ -215,12 +213,6 @@ python DSA/2\ Stack.py
 **4. Recommended editor**
 
 Open the repo in [VS Code](https://code.visualstudio.com/) — workspace settings are already included in `.vscode/settings.json`.
-
----
-
-## 📜 License
-
-This project is licensed under the [MIT License](LICENSE).
 
 ---
 
