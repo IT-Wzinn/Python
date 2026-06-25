@@ -1,5 +1,5 @@
 <div align="center">
-  <img src=".vscode/py.png" alt="Python Learning" width="120px" />
+  <img src=".vscode/py.png" alt="Python Learning" width="750px" />
 
   # 🐍 Python Learning Repository
 
