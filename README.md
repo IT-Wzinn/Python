@@ -93,14 +93,7 @@ Python/
 | 9 | **Dictionary** | Key-value pairs, `get`, `keys`, `values`, `items`, `update`, `pop` |
 | 10 | **Modules** | `import`, `from ... import`, `from ... import *` |
 
-```python
-# Quick demo — f-string & list comprehension
-name = "Vinh"
-scores = [8, 9, 7, 10]
-avg = sum(scores) / len(scores)
-print(f"Hello {name}! Your average score is {avg:.1f}")
-# Output: Hello Vinh! Your average score is 8.5
-```
+
 
 
 
