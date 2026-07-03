@@ -112,24 +112,6 @@ Python/
 | 3 | `3 Dong Goi.py` | **Encapsulation** | `public`, `_protected`, `__private`, getters & setters |
 | 4 | `4 Truu Tuong.py` | **Abstraction** | `ABC`, `@abstractmethod`, interface-like design |
 
-```python
-# Quick demo — Inheritance & Polymorphism
-from abc import ABC, abstractmethod
-
-class Animal(ABC):
-    @abstractmethod
-    def speak(self): pass
-
-class Dog(Animal):
-    def speak(self): return "Woof!"
-
-class Cat(Animal):
-    def speak(self): return "Meow!"
-
-for animal in [Dog(), Cat()]:
-    print(animal.speak())
-```
-
 
 
 ---
@@ -146,19 +128,6 @@ for animal in [Dog(), Cat()]:
 | 2 | `2 Stack.py` | **Stack (LIFO)** | `push` / `pop` / `peek` using `list` |
 | 3 | `3 Queue.py` | **Queue (FIFO)** | `enqueue` / `dequeue` using `collections.deque` |
 | 4 | `4. Hash Tables.py` | **Hash Table** | Key-value mapping, frequency counting using `dict` |
-
-```python
-# Quick demo — Stack & Queue
-from collections import deque
-
-stack = []
-stack.append(1); stack.append(2); stack.append(3)
-print("Stack pop:", stack.pop())       # 3 — LIFO
-
-queue = deque()
-queue.append("a"); queue.append("b"); queue.append("c")
-print("Queue dequeue:", queue.popleft())  # a — FIFO
-```
 
 
 
