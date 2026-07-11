@@ -5,12 +5,14 @@
 
   *From fundamentals to data structures — a structured self-study journey in Python.*
 
-  <br/>
-  ![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=flat-square&logo=python&logoColor=white)
-  ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
-  ![Status](https://img.shields.io/badge/Status-In%20Progress-orange?style=flat-square)
-  ![Stars](https://img.shields.io/github/stars/?style=flat-square&color=yellow)
-</div>
+ <p align="center">
+  <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/License-MIT-green?style=flat-square" alt="License">
+  <img src="https://img.shields.io/badge/Status-In%20Progress-orange?style=flat-square" alt="Status">
+</p>
+
+
+
 
 ---
 
