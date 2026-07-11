@@ -1,18 +1,16 @@
-<div align="center">
+<p align="center">
   <img src=".vscode/py.png" alt="Python Learning" width="750px" />
+</p>
 
-  # 🐍 Python Learning Repository
+# 🐍 Python Learning Repository
 
-  *From fundamentals to data structures — a structured self-study journey in Python.*
+*From fundamentals to data structures — a structured self-study journey in Python.*
 
- <p align="center">
+<p align="center">
   <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/License-MIT-green?style=flat-square" alt="License">
   <img src="https://img.shields.io/badge/Status-In%20Progress-orange?style=flat-square" alt="Status">
 </p>
-
-
-
 
 ---
 
@@ -36,19 +34,19 @@ This repository documents my personal learning path in Python — from core synt
 
 ## 🎥 Video Tutorial
 
-<div align="center">
+<p align="center">
   <a href="https://www.youtube.com/watch?v=ix9cRaBkVe0" target="_blank">
-    <img src=".vscode/thumbnail.jpg" alt="Watch the Python Tutorial" width="560px" style="border-radius: 8px;" />
+    <img src=".vscode/thumbnail.jpg" alt="Watch the Python Tutorial" width="560px" />
   </a>
   <br/>
   <em>▶ Click to watch the full Python tutorial on YouTube</em>
-</div>
+</p>
 
 ---
 
 ## 📂 Repository Structure
 
-```
+```text
 Python/
 ├── .vscode/
 │   ├── 1.webp … 7.webp      ← Illustration images
@@ -80,8 +78,6 @@ Python/
 
 > Covers the essential building blocks of Python: types, I/O, control flow, collections, and modules.
 
-
-
 | # | Topic | Details |
 |---|-------|---------|
 | 1 | **Data Types** | `str`, `int`, `float`, `bool`, type casting |
@@ -95,17 +91,11 @@ Python/
 | 9 | **Dictionary** | Key-value pairs, `get`, `keys`, `values`, `items`, `update`, `pop` |
 | 10 | **Modules** | `import`, `from ... import`, `from ... import *` |
 
-
-
-
-
 ---
 
 ## 🧱 Object-Oriented Programming — OOP
 
 > The four pillars of OOP implemented in Python with practical, real-world examples.
-
-
 
 | # | File | Concept | Description |
 |---|------|---------|-------------|
@@ -114,41 +104,40 @@ Python/
 | 3 | `3 Dong Goi.py` | **Encapsulation** | `public`, `_protected`, `__private`, getters & setters |
 | 4 | `4 Truu Tuong.py` | **Abstraction** | `ABC`, `@abstractmethod`, interface-like design |
 
-
-
 ---
 
 ## 🗄️ Data Structures & Algorithms — DSA
 
 > Core data structures implemented from first principles using Python's built-in tools.
 
-
-
 | # | File | Structure | Key Operations |
-|---|------|-----------|---------------|
+|---|------|-----------|----------------|
 | 1 | `1 List.py` | **Array / List** | Access, insert, delete, traverse — O(1) to O(n) |
 | 2 | `2 Stack.py` | **Stack (LIFO)** | `push` / `pop` / `peek` using `list` |
 | 3 | `3 Queue.py` | **Queue (FIFO)** | `enqueue` / `dequeue` using `collections.deque` |
 | 4 | `4. Hash Tables.py` | **Hash Table** | Key-value mapping, frequency counting using `dict` |
 
-
-
 ---
 
 ## 🚀 How to Use
 
-**1. Clone the repository**
+### 1. Clone the repository
+
 ```bash
 git clone https://github.com/<your-username>/Python.git
 cd Python
 ```
 
-**2. Make sure Python 3 is installed**
+### 2. Make sure Python 3 is installed
+
 ```bash
-python --version   # Should be 3.x
+python --version
 ```
 
-**3. Run any file directly**
+> Expected output: **Python 3.x**
+
+### 3. Run any file directly
+
 ```bash
 # Examples
 python Based/Notes.py
@@ -156,12 +145,12 @@ python OOP/1\ KeThua.py
 python DSA/2\ Stack.py
 ```
 
-**4. Recommended editor**
+### 4. Recommended editor
 
-Open the repo in [VS Code](https://code.visualstudio.com/) — workspace settings are already included in `.vscode/settings.json`.
+Open the repository in **VS Code**. Workspace settings are already included in `.vscode/settings.json`.
 
 ---
 
-<div align="center">
+<p align="center">
   <sub>Built with ❤️ as part of a self-study journey toward AI Engineering.</sub>
-</div>
+</p>
